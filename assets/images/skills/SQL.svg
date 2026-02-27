@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <ellipse cx="64" cy="32" rx="48" ry="16" fill="#CC2927" />
+  
+  <rect x="16" y="32" width="96" height="64" fill="#CC2927" />
+  
+  <ellipse cx="64" cy="96" rx="48" ry="16" fill="#A3201F" />
+  
+  <ellipse cx="64" cy="96" rx="48" ry="16" fill="none" stroke="#000000" stroke-width="2" />
+  
+  <text 
+    x="50%" 
+    y="65%" 
+    fill="#FFFFFF" 
+    font-size="28" 
+    font-family="Arial, Helvetica, sans-serif" 
+    font-weight="bold" 
+    text-anchor="middle" 
+    alignment-baseline="middle">
+    SQL
+  </text>
+</svg>
